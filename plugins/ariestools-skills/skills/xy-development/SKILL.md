@@ -3,7 +3,7 @@ name: xy-development
 description: "Core development standards for TypeScript, Rust, Go, C#/.NET, C/C++, Python, Kotlin, and Swift, plus Git workflow, safe branch/worktree/stash hygiene, deployment conventions, testing principles, behavior-preserving refactors, repository workflow, and the Definition of Done. Use when writing, reviewing, or refactoring code in any of those languages; writing tests; auditing or reorganizing a workspace's package graph; running build, lint, test, or dev commands; adding or upgrading dependencies; committing, branching, merging, releasing, or deploying; writing PRD acceptance criteria; or before declaring any task complete."
 metadata:
   # x-release-please-start-version
-  version: "0.1.16"
+  version: "0.1.17"
   # x-release-please-end
 ---
 
@@ -56,7 +56,7 @@ Read when committing, branching, pushing, merging or opening PRs, undoing a chan
 Read when auditing or cleaning up branches, worktrees or stashes. Covers live merge/PR/deployment evidence, useful-work preservation, independently verified recovery bundles, guarded removal and recovery. At natural task boundaries, consider an occasional evidence-based audit suggestion; this never grants deletion authority. The optional helper has read-only audit and verified-backup modes only.
 
 #### [Deployment Conventions](deployment.md)
-Read when creating, changing, simplifying, or migrating deployment workflows or provider branch mappings. Covers `<environment>[-<component>]-<target>[-<build-mode>]` names, native Vercel versus CI prebuilt/image delivery, one automatic build/deploy path, explicit approval for naming exceptions, homelab scope, and compatibility across independently deployed components.
+Read when creating, changing, simplifying, or migrating deployment workflows or provider branch mappings. Covers `<environment>[-<component>]-<target>[-<build-mode>]` names, native Vercel versus CI prebuilt/image delivery, one automatic build/deploy path, explicit approval for naming exceptions, other routes' scope, and compatibility across independently deployed components.
 
 #### [Testing Principles](testing.md)
 Read when writing tests, discussing test strategy, or evaluating coverage. Covers framework-agnostic principles: behavior-focused names, arrange/act/assert, one concept per test, testing the public interface, independent and deterministic tests, minimal mocking that still leaves the real wiring tested, and coverage strategy (recommended 95% line target with 100% as an anti-goal, plus binding repository CI gates). Language-specific runners and layouts live in each language file above and in [xy-toolchain testing](../xy-toolchain/testing.md) for JS/TS.

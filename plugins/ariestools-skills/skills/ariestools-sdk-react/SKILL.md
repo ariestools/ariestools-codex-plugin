@@ -3,7 +3,7 @@ name: ariestools-sdk-react
 description: "Aries Tools React UI libraries — the @ariestools/sdk-react umbrella and its subpaths, the focused foundation, ui, app, analytics, crypto and feature packages, their peers (React 19, MUI 9, react-router 8, ethers, @ariestools/pixel, @ariestools/eth-address) and undeclared @ariestools/sdk import, the one-copy-per-context import rule, and house patterns (providers, useAsyncEffect, usePromise, error boundaries, user events, stories). Use when installing or importing @ariestools/sdk-react*, choosing the package that owns a component or hook, writing components in a repo on sdk-react, debugging an ignored sdk-react provider, or migrating from @xylabs/sdk-react, @xylabs/react-* or sdk-react-core."
 metadata:
   # x-release-please-start-version
-  version: "0.1.16"
+  version: "0.1.17"
   # x-release-please-end
 ---
 
@@ -15,7 +15,7 @@ metadata:
 
 **Skill identity.** When you present a plan, an acknowledgement, or a completion summary, state which skills informed it as `ariestools-sdk-react v<version>`, and list each other active skill from this pack the same way. Read the version from this file's `metadata.version`, never from an example.
 
-**Scope.** The 11 `@ariestools/sdk-react*` packages at 12.0.1, published from the private [`ariestools/sdk-react`](https://github.com/ariestools/sdk-react) repository. Not covered: `@ariestools/sdk` utilities and peers ([ariestools-sdk](../ariestools-sdk/SKILL.md)); build, lint, test and deplint tooling ([xy-toolchain](../xy-toolchain/SKILL.md)); actor and host kits ([ariestools-actor](../ariestools-actor/SKILL.md)); XYO and XL1 packages (the [xyo-skills](https://github.com/XYOracleNetwork/xyo-skills) pack); and general React app design, MUI theming and Storybook setup.
+**Scope.** The 11 `@ariestools/sdk-react*` packages at 12.0.1, published from the sdk-react monorepo ([`@ariestools/sdk-react`](https://www.npmjs.com/package/@ariestools/sdk-react) on npm). Not covered: `@ariestools/sdk` utilities and peers ([ariestools-sdk](../ariestools-sdk/SKILL.md)); build, lint, test and deplint tooling ([xy-toolchain](../xy-toolchain/SKILL.md)); actor and host kits ([ariestools-actor](../ariestools-actor/SKILL.md)); XYO and XL1 packages (the [xyo-skills](https://github.com/XYOracleNetwork/xyo-skills) pack); and general React app design, MUI theming and Storybook setup.
 
 **Traps.**
 
@@ -45,7 +45,7 @@ Read when finding which package and subpath owns a component, hook or context; c
 
 ### [Component and hook patterns](patterns.md)
 
-Read when writing components or hooks in sdk-react style (module layout, the context, provider and hook triple in React 19 form, MUI prop types, `sx` merging and `ref` as a prop); using `useAsyncEffect`, `usePromise` or `useAtomicPromise` (a returned cleanup is ignored, and an async rejection comes back as state `'resolved'` with an error); wiring `ThrownErrorBoundary`, `ErrorReporterProvider` and a global reporter; implementing a `UserEventHandler` and knowing which components emit events; writing stories and specs; or adding a module inside the sdk-react repo.
+Read when writing components or hooks in sdk-react style (module layout, the context, provider and hook triple in React 19 form, MUI prop types, `sx` merging and `ref` as a prop); using `useAsyncEffect`, `usePromise` or `useAtomicPromise` (a returned cleanup is ignored, and an async rejection comes back as state `'resolved'` with an error); wiring `ThrownErrorBoundary`, `ErrorReporterProvider` and a global reporter; implementing a `UserEventHandler` and knowing which components emit events; or writing stories and specs.
 
 ### [Migrating to @ariestools/sdk-react](migration.md)
 
